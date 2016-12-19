@@ -1,1 +1,1 @@
-Welcome to the rails_paperclip_jcrop_WG wiki!
+請先看[Reverse image cropping in rails4](https://github.com/NickWarm/rails_paperclip_jcrop_WG/wiki/Reverse-image-cropping-in-rails4)知道實做需要的知識後，再看[image cropping較佳的寫法](https://github.com/NickWarm/rails_paperclip_jcrop_WG/wiki/image-cropping較佳的寫法)
