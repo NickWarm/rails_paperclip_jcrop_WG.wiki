@@ -1,4 +1,4 @@
-# 逆向工程：Image_cropping_in_rails4 - GitHub
+# 逆向工程：Image_cropping_in_rails4 GitHub
 
 最初研究這則範例
 - [awijeet/Image_cropping_in_rails4 GitHub](https://github.com/awijeet/Image_cropping_in_rails4)
